@@ -59,9 +59,7 @@ function Contact() {
           text-[#B8B8C0]/70
         "
       >
-        Open to Full-Stack Development and Applied AI internships,
-        collaborations, and exciting opportunities to build
-        meaningful projects.
+        "I'm open to software development internships, collaborative projects, and opportunities to learn and contribute. Feel free to connect!"
       </motion.p>
 
       <motion.section

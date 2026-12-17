@@ -144,9 +144,23 @@ function Hero() {
               Rekha Sree
             </h1>
 
+            <h3
+              className="
+                text-[#B8B8C0]
+                
+                text-[8px]
+                sm:text-[10px]
+                lg:text-xl
+
+                font-bold
+                leading-tight
+              ">
+                Computer Science Student | Aspiring Software Engineer
+              </h3>
+
             <TypeAnimation
               sequence={[
-                "Building modern and responsive web experiences.",
+                "Building software, solving problems, and exploring full-stack development and AI.",
               ]}
               wrapper="p"
               cursor={true}
@@ -155,10 +169,11 @@ function Hero() {
               className="
                 mt-8
                 sm:mt-4
+                leading-tight
 
-                text-[10px]
-                sm:text-lg
-                lg:text-2xl
+                text-[6px]
+                sm:text-[8px]
+                lg:text-lg
 
                 text-[#B8B8C0]
 
@@ -169,6 +184,7 @@ function Hero() {
             <a
               href="#projects"
               className="
+                mt-3
                 inline-flex
                 items-center
                 gap-1

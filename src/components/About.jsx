@@ -1,36 +1,20 @@
 
 import {
   FaReact,
-  FaHtml5,
-  FaJsSquare,
-  FaFigma,
+  FaCode,
   FaServer,
   FaBrain,
   FaTools,
 } from "react-icons/fa";
 
-import {
-  SiTailwindcss,
-  SiNodedotjs,
-  SiExpress,
-  SiMysql,
-  SiMongodb,
-  SiTypescript,
-  SiTensorflow,
-  SiGit,
-  SiGithub,
-  SiVite,
-} from "react-icons/si";
-
 import { motion } from "framer-motion";
 
 function About() {
-
   const fadeInUp = {
     initial: { opacity: 0 },
     whileInView: { opacity: 1 },
     transition: { duration: 1.2 },
-    viewport: { once: true }
+    viewport: { once: true },
   };
 
   const skillCard =
@@ -39,20 +23,21 @@ function About() {
   const skillCard_icon =
     "text-2xl sm:text-3xl md:text-4xl text-[#B388FF]";
 
-  const skillCard_text =
-    "text-sm sm:text-base md:text-lg";
-
   const skillTag =
     "px-2.5 py-1.5 text-xs sm:text-sm md:text-base text-[#E9D5FF] bg-[#B388FF]/10 border border-[#B388FF]/20 rounded-lg";
 
   const categories = [
+    {
+      title: "Programming Languages",
+      icon: <FaCode className={skillCard_icon} />,
+      skills: ["C++", "C", "Python", "JavaScript"],
+    },
     {
       title: "Frontend Development",
       icon: <FaReact className={skillCard_icon} />,
       skills: [
         "HTML",
         "CSS",
-        "JavaScript",
         "React",
         "Tailwind CSS",
         "TypeScript (Basic)",
@@ -73,7 +58,7 @@ function About() {
       title: "AI & Machine Learning",
       icon: <FaBrain className={skillCard_icon} />,
       skills: [
-        "Python",
+        "Xception",
         "TensorFlow",
         "Grad-CAM",
         "LIME",
@@ -126,10 +111,10 @@ function About() {
       <motion.div
         {...fadeInUp}
         className="
-          text-lg
-          sm:text-xl
-          md:text-2xl
-          lg:text-3xl
+          text-[14px]
+          sm:text-lg
+          md:text-xl
+          lg:text-2xl
           max-w-[1325px]
           font-['DM_Sans']
           mx-auto
@@ -137,12 +122,7 @@ function About() {
           mt-8
         "
       >
-        I'm a Computer Science student at IIIT Dharwad, passionate
-        about software development and creating modern digital
-        experiences. I enjoy building interactive web applications,
-        exploring AI technologies, solving real-world problems, and
-        continuously improving my skills through hands-on projects
-        and learning.
+        I'm a Computer Science student at IIIT Dharwad with an interest in software engineering, full-stack development, and applied AI. I enjoy building interactive web applications, exploring new technologies, and working on projects that solve practical problems. Through individual and collaborative projects, I've gained hands-on experience with frontend development, backend fundamentals, databases, and explainable AI. I'm continuously expanding my technical knowledge and exploring ways to build useful, reliable, and user-friendly software.
       </motion.div>
 
       <motion.div
@@ -168,31 +148,39 @@ function About() {
           grid
           grid-cols-1
           sm:grid-cols-2
+          lg:grid-cols-12
           gap-5
           sm:gap-6
           md:gap-8
-          lg:gap-10
+          lg:gap-8
           mt-10
           w-full
-          max-w-[1050px]
+          max-w-[1150px]
         "
       >
-        {categories.map((category) => (
+        {categories.map((category, index) => (
           <div
             key={category.title}
-            className={skillCard}
+            className={`
+              ${skillCard}
+              lg:col-span-4
+              ${index === 3 ? "lg:col-start-3" : ""}
+              ${index === 4 ? "lg:col-start-7" : ""}
+            `}
           >
             <div className="flex items-center justify-center gap-3">
               {category.icon}
 
-              <h3 className="
-                text-base
-                sm:text-lg
-                md:text-xl
-                lg:text-2xl
-                font-['Fredoka']
-                text-white
-              ">
+              <h3
+                className="
+                  text-base
+                  sm:text-[14px]
+                  md:text-lg
+                  lg:text-xl
+                  font-['Fredoka']
+                  text-white
+                "
+              >
                 {category.title}
               </h3>
             </div>
